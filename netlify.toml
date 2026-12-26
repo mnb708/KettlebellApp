@@ -1,0 +1,6 @@
+# Netlify builds the site from this repository on every push.
+# It runs make-publish.sh and serves only the app files in ./publish
+# (not the plan, README or tests).
+[build]
+  command = "sh make-publish.sh"
+  publish = "publish"

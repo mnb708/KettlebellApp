@@ -1,0 +1,6 @@
+# Built by make-publish.sh
+publish/
+kettlebell-publish.zip
+
+# macOS
+.DS_Store
