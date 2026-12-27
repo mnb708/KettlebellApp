@@ -171,6 +171,12 @@ table.past.wide td { text-align: left; }
 .wk-controls .end { color: var(--danger); }
 .wk-controls .hide { visibility: hidden; } /* keeps the other buttons from moving */
 
+/* Netlify adds a "Powered by Netlify" badge (64 px) to the bottom-right corner of the
+   live site; keep the buttons and the sticky Start button clear of it. */
+body:has(#nl-badge-frame) .wk { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
+body:has(#nl-badge-frame) .page { padding-bottom: calc(100px + env(safe-area-inset-bottom)); }
+body:has(#nl-badge-frame) .sticky { bottom: calc(76px + env(safe-area-inset-bottom)); }
+
 /* Landscape iPad, or the TV through Screen Mirroring: clock left, panel right. */
 @media (orientation: landscape) and (min-width: 700px) {
   .wk-main { grid-template-columns: 1.5fr 1fr; align-items: center; }
